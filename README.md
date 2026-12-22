@@ -4,7 +4,7 @@ I'm 17 and I design and build software from start to finish. I founded [Casfolio
 
 I'm open to internships and freelance work: [hi@camiloq.com](mailto:hi@camiloq.com)
 
-**[camiloq.com](https://camiloq.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/camilo-quiros-mendoza/)
+**[camiloq.com](https://camiloq.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/camilo-quir%C3%B3s-mendoza-90b817390/)
 
 <br>
 
@@ -26,9 +26,9 @@ My extended essay in mathematics asks how far one step of gradient descent can g
 | [**TrackMania**](https://camiloq.com/#work) | A neural network that drives tracks it has never seen. PyTorch. |
 | [**IMPETUS**](https://www.impetus.mx) | Online store for a coffee roaster. Next.js and Shopify. |
 | [**3R Dental**](https://3d-dental.vercel.app) | Website for a dental clinic. |
-| [**Yearbook**](https://github.com/EsElCamii/Interactive-Yearbook-Viewer-2) | Page-turning yearbook viewer for my school. |
-| [**NICMUN**](https://igtrwz.mimo.run/index.html) | Model UN conference website. [Code](https://github.com/EsElCamii/nicmun-online) |
-| [**Small Python projects**](https://github.com/EsElCamii/Small-Py-Proyects) | A collection of small Python programs. |
+| [**Yearbook**](https://github.com/camiloooq/Interactive-Yearbook-Viewer-2) | Page-turning yearbook viewer for my school. |
+| [**NICMUN**](https://igtrwz.mimo.run/index.html) | Model UN conference website. [Code](https://github.com/camiloooq/nicmun-online) |
+| [**Small Python projects**](https://github.com/camiloooq/Small-Py-Proyects) | A collection of small Python programs. |
 | [**Repásalo**](https://camiloq.com/#work) | Exam prep app in Flutter. In development. |
 
 TypeScript, React, Next.js, Postgres, Shopify, Python, PyTorch, Flutter. English and Spanish.
