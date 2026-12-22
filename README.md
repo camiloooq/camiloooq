@@ -1,68 +1,36 @@
-<!--
-    Hey there, I'm Camilo Quirós Mendoza!
-    Happy to see you exploring my profile!
-    Feel free to take inspiration from my work or reach out to collaborate.
--->
+<a href="https://camiloq.com"><img src="assets/hero.jpg" width="100%" alt="Camilo Quirós. A Cray-1 supercomputer on black."></a>
 
-<a href="https://jurre.me/">
-  <img src="https://github.com/EsElCamii/Camilo-Quiros/blob/main/CAMILOOO.png" alt="Camilo" />
-</a>
+I'm 17 and I design and build software from start to finish. I founded [Casfolio](https://casfolio.net), a portfolio app used by more than 400 IB students in 21 countries.
+
+I'm open to internships and freelance work: [hi@camiloq.com](mailto:hi@camiloq.com)
+
+**[camiloq.com](https://camiloq.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/camilo-quiros-mendoza/)
 
 <br>
-<br>
-<hr>
 
-<p align="center">
-  <a href="https://github.com/Jurredr/github-widgetbox">
-    <img width="100%" src="https://github-widgetbox.vercel.app/api/profile?username=EsElCamii&data=followers,repositories,stars,commits&theme=dark" alt="GitHub WidgetBox" />
-  </a>
-  <a href="https://github.com/Jurredr/github-widgetbox">
-          <img width="49%" src="https://github-widgetbox.vercel.app/api/skills?frameworks=react,next,tailwind&tools=git,npm,nodejs&includeNames=true&theme=nautilus" alt="GitHub WidgetBox" />
-    <img width="49%" src="https://github-widgetbox.vercel.app/api/skills?names=html,css,js,ts,python,mysql,lua&includeNames=true&theme=nautilus" alt="GitHub WidgetBox" />
-  </a>
-</p>
+<a href="https://casfolio.net"><img src="assets/casfolio.jpg" width="100%" alt="Casfolio, used by more than 400 students. The dashboard on a phone, with the desktop version behind it."></a>
 
----
+<a href="https://camiloq.com/#work"><img src="assets/backpropagation.gif" width="100%" alt="The loss surface of a small neural network. One step of gradient descent drops into the valley, then climbs back to the height where it began."></a>
 
-### 🏄 Backstory
-I'm Camilo, a 16-year-old student based in Mexico, riding the waves both literally and digitally.
-I started building websites as a creative outlet and quickly fell in love with frontend development. Surfing, video games, and Star Wars keep me inspired while I code.
+My extended essay in mathematics asks how far one step of gradient descent can go before it stops helping. For this network, the answer is 3.00. The surface is drawn from its real loss, and you can move the step yourself [on my site](https://camiloq.com/#work).
 
-Recently, my school projects like *StudentEats* and the *Interactive Yearbook* got recognized by school administrators and universities, including Anáhuac and Universidades Colón. I'm now working on expanding these ideas, always aiming to bring design and functionality together—like catching the perfect wave.
-
----
-
-### 📈 GitHub Stats
-<p align="center">
-  <img width="53%" src="https://github-readme-stats.vercel.app/api?username=EsElCamii&count_private=true&show_icons=true&theme=github_dark" alt="User stats" />
-  <img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsElCamii&layout=compact&theme=github_dark" alt="Top languages" />
-</p>
-
----
-
-### 📡 Connect With Me
 <p>
-  <a href="https://www.linkedin.com/in/camilo-quiros-mendoza/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:camiloquiros.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/EsElCamii">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://xust4o.mimo.run/index.html">
-    <img src="https://img.shields.io/badge/Portfolio-0000FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+<a href="https://camiloq.com/#work"><img src="assets/trackmania.gif" width="49.5%" alt="TrackMania, 8 of 10 laps. Low-resolution frames of a race car, as the neural network sees them."></a>
+<a href="https://camiloq.com/#work"><img src="assets/repasalo.jpg" width="49.5%" alt="Repásalo, in development. The home screen on a phone, with four more screens behind it."></a>
 </p>
 
----
+| Project | What it is |
+|---|---|
+| [**Casfolio**](https://casfolio.net) | Portfolio app for IB students. Product, design and code. |
+| [**Backpropagation**](https://camiloq.com/#work) | Extended essay in mathematics, with every derivative checked numerically. |
+| [**TrackMania**](https://camiloq.com/#work) | A neural network that drives tracks it has never seen. PyTorch. |
+| [**IMPETUS**](https://www.impetus.mx) | Online store for a coffee roaster. Next.js and Shopify. |
+| [**3R Dental**](https://3d-dental.vercel.app) | Website for a dental clinic. |
+| [**Yearbook**](https://github.com/EsElCamii/Interactive-Yearbook-Viewer-2) | Page-turning yearbook viewer for my school. |
+| [**NICMUN**](https://igtrwz.mimo.run/index.html) | Model UN conference website. [Code](https://github.com/EsElCamii/nicmun-online) |
+| [**Small Python projects**](https://github.com/EsElCamii/Small-Py-Proyects) | A collection of small Python programs. |
+| [**Repásalo**](https://camiloq.com/#work) | Exam prep app in Flutter. In development. |
 
-### 📄 Resume
-> 📁 <a href="https://drive.google.com/drive/folders/1hJGhQTtzDUzMqRtoIQUx7QTLtCN726ZK?usp=sharing" download>Download my resume here</a>
+TypeScript, React, Next.js, Postgres, Shopify, Python, PyTorch, Flutter. English and Spanish.
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=001F54&height=120&section=footer" alt="footer"/>
-
-<!--
-     Thanks for visiting my profile :)
--->
+<sub>Cray-1 photo by [Rama](https://commons.wikimedia.org/wiki/File:Cray_1_IMG_9126.jpg), [CC BY-SA 2.0 FR](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en), converted to black and white.</sub>
